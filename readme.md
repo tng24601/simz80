@@ -78,6 +78,7 @@ Both methods are implemented but only the first method is released. The release 
 
 # Memory map
 
+```
       +------------------+
 FFFF  | Z80mon variables |
       |                  |
@@ -101,6 +102,8 @@ E000  |                  |
       |                  |
 0000  |                  |
       +------------------+
+
+```
 
 # Test Procedure
 
